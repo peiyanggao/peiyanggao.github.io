@@ -14,4 +14,5 @@ A concise guide to the main sections of this website. An [XML sitemap]({{ base_p
 - [Conferences]({{ base_path }}/conferences/)
 - [Photography]({{ base_path }}/photography/)
 - [CV]({{ base_path }}/cv/)
+- [Weekly Reads]({{ base_path }}/research-interests/)
 - [Terms and Privacy Policy]({{ base_path }}/terms/)

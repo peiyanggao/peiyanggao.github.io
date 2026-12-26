@@ -4,7 +4,8 @@ collection: publications
 category: firstauthor
 permalink: /publication/2023-09-26-liver-dysfunction-dementia
 excerpt: 'In 431,699 UK Biobank participants, liver dysfunction was associated with incident dementia, poorer cognitive performance, and differences in brain structure. The study examined liver enzymes (ALT, AST, GGT) and liver diseases, including alcoholic liver disease and fibrosis/cirrhosis.'
-date: 2023-09-26
+date: 2023-10-13
+issue_year: 2024
 venue: 'Journal of Neurochemistry'
 paperurl: 'https://onlinelibrary.wiley.com/doi/10.1111/jnc.15988'
 ---

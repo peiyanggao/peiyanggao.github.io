@@ -18,6 +18,6 @@ main:
     url: /photography/
   - title: "CV"
     url: /cv/
-  - title: "Research Interests"
+  - title: "Weekly Reads"
     url: /research-interests/
     two_lines: true

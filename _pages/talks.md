@@ -115,7 +115,7 @@ International and domestic conferences I have attended as an oral or poster pres
   <div class="conf-card" data-img="/images/conferences/oral/aaic-2024-oral.jpg" data-caption="AAIC 2024 · Philadelphia · Jul 2024">
     <img src="/images/conferences/oral/aaic-2024-oral.jpg" alt="AAIC 2024">
     <div class="conf-card-body">
-      <div class="conf-card-meta">AAIC 2024<br>Philadelphia · Jul 2025</div>
+      <div class="conf-card-meta">AAIC 2024<br>Philadelphia · Jul 2024</div>
     </div>
   </div>
 
